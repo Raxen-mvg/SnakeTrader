@@ -1,59 +1,59 @@
 # Paper trading report
 
-Updated 2026-11-30 15:04 IST. Model picks as of 2026-11-27. Each strategy started with Rs 200,000 of fake money. Costs are Zerodha's published charges. Goal: +10% by 2026-10-31 (tracked, not traded on).
+Updated 2026-11-30 15:07 IST. Model picks as of 2026-11-27. Each strategy started with Rs 200,000 of fake money. Costs are Zerodha's published charges. Goal: +10% by 2026-10-31 (tracked, not traded on).
 
 | Strategy | Equity (Rs) | Return | Closed trades | Win rate | Costs paid (Rs) |
 |:---|---:|---:|---:|---:|---:|
-| benchmark | 226,331 | +13.16% | 0 | - | 237 |
-| unified | 225,982 | +12.99% | 0 | - | 236 |
-| intramonth | 213,194 | +6.60% | 0 | - | 235 |
-| oracle | 212,056 | +6.03% | 0 | - | 233 |
-| random_hold | 210,092 | +5.05% | 14 | 71% | 1,093 |
-| intraweek | 206,389 | +3.19% | 45 | 51% | 4,937 |
-| nifty_calls | 206,273 | +3.14% | 3 | 33% | 231 |
-| snake_abs_exit_conv | 205,203 | +2.60% | 2 | 50% | 345 |
-| snake_abs_exit | 203,954 | +1.98% | 2 | 50% | 345 |
-| benchmark_smallcap | 203,116 | +1.56% | 0 | - | 237 |
+| benchmark | 226,385 | +13.19% | 0 | - | 237 |
+| unified | 226,164 | +13.08% | 0 | - | 236 |
+| intramonth | 213,411 | +6.71% | 0 | - | 235 |
+| oracle | 212,092 | +6.05% | 0 | - | 233 |
+| random_hold | 210,087 | +5.04% | 14 | 71% | 1,093 |
+| nifty_calls | 206,681 | +3.34% | 3 | 33% | 231 |
+| intraweek | 206,331 | +3.17% | 45 | 51% | 4,937 |
+| snake_abs_exit_conv | 204,805 | +2.40% | 2 | 50% | 345 |
+| snake_abs_exit | 203,750 | +1.88% | 2 | 50% | 345 |
+| benchmark_smallcap | 202,993 | +1.50% | 0 | - | 237 |
 | intraday | 200,000 | +0.00% | 0 | - | 0 |
 | gold_trend | 200,000 | +0.00% | 0 | - | 0 |
 | statarb | 200,000 | +0.00% | 0 | - | 0 |
-| snake_abs | 198,871 | -0.56% | 1 | 100% | 255 |
-| snake_abs_conv | 198,686 | -0.66% | 1 | 100% | 255 |
-| snake_viper_wild | 195,271 | -2.37% | 17 | 47% | 2,973 |
-| snake_anaconda | 191,411 | -4.29% | 3 | 33% | 374 |
-| snake_viper_tick | 190,644 | -4.68% | 16 | 44% | 2,768 |
+| snake_abs | 198,664 | -0.67% | 1 | 100% | 255 |
+| snake_abs_conv | 198,472 | -0.76% | 1 | 100% | 255 |
+| snake_viper_wild | 195,463 | -2.27% | 17 | 47% | 2,973 |
+| snake_anaconda | 191,187 | -4.41% | 3 | 33% | 374 |
+| snake_viper_tick | 190,832 | -4.58% | 16 | 44% | 2,768 |
 | snake_nonews | 188,910 | -5.54% | 6 | 17% | 515 |
 | snake | 187,855 | -6.07% | 6 | 17% | 518 |
-| gold | 168,493 | -15.75% | 0 | - | 237 |
+| gold | 168,526 | -15.74% | 0 | - | 237 |
 
-Combined allocator (virtual): Rs 189,359 (-5.32%).
+Combined allocator (virtual): Rs 189,376 (-5.31%).
 
 Profit on 2026-11-30:
 
 | Strategy | Rs | % |
 |:---|---:|---:|
-| nifty_calls | +4,437 | +2.20% |
-| benchmark | +2,892 | +1.29% |
-| unified | +2,516 | +1.13% |
-| snake_viper_wild | +2,416 | +1.25% |
-| intramonth | +2,033 | +0.96% |
-| benchmark_smallcap | +1,670 | +0.83% |
-| snake_viper_tick | +1,066 | +0.56% |
-| oracle | +456 | +0.22% |
+| nifty_calls | +4,845 | +2.40% |
+| benchmark | +2,945 | +1.32% |
+| unified | +2,699 | +1.21% |
+| snake_viper_wild | +2,608 | +1.35% |
+| intramonth | +2,250 | +1.06% |
+| benchmark_smallcap | +1,547 | +0.77% |
+| snake_viper_tick | +1,254 | +0.66% |
+| oracle | +492 | +0.23% |
 | intraday | +0 | +0.00% |
 | snake_nonews | +0 | +0.00% |
 | snake | +0 | +0.00% |
 | statarb | +0 | +0.00% |
 | gold_trend | +0 | +0.00% |
-| snake_abs_exit | -340 | -0.17% |
-| snake_abs_conv | -827 | -0.41% |
-| snake_abs | -832 | -0.42% |
-| random_hold | -1,274 | -0.60% |
-| snake_abs_exit_conv | -1,332 | -0.65% |
-| intraweek | -1,506 | -0.72% |
-| snake_anaconda | -1,613 | -0.84% |
-| gold | -2,137 | -1.25% |
+| snake_abs_exit | -544 | -0.27% |
+| snake_abs | -1,040 | -0.52% |
+| snake_abs_conv | -1,041 | -0.52% |
+| random_hold | -1,279 | -0.60% |
+| intraweek | -1,565 | -0.75% |
+| snake_abs_exit_conv | -1,730 | -0.84% |
+| snake_anaconda | -1,838 | -0.95% |
+| gold | -2,104 | -1.23% |
 
-Average per day so far: benchmark Rs +612, unified Rs +604, intramonth Rs +307, oracle Rs +280, random_hold Rs +235, intraweek Rs +149, nifty_calls Rs +146, snake_abs_exit_conv Rs +130, snake_abs_exit Rs +99, benchmark_smallcap Rs +80, statarb Rs +0, gold_trend Rs +0, intraday Rs +0, snake_abs Rs -28, snake_abs_conv Rs -33, snake_viper_wild Rs -135, snake_anaconda Rs -226, snake_nonews Rs -270, snake Rs -289, snake_viper_tick Rs -292, gold Rs -733
+Average per day so far: benchmark Rs +614, unified Rs +608, intramonth Rs +312, oracle Rs +281, random_hold Rs +235, nifty_calls Rs +155, intraweek Rs +147, snake_abs_exit_conv Rs +120, snake_abs_exit Rs +94, benchmark_smallcap Rs +77, statarb Rs +0, gold_trend Rs +0, intraday Rs +0, snake_abs Rs -33, snake_abs_conv Rs -38, snake_viper_wild Rs -130, snake_anaconda Rs -232, snake_nonews Rs -270, snake_viper_tick Rs -286, snake Rs -289, gold Rs -732
 
 Option results are SIMULATED (Black-Scholes on the real Nifty level), not real option prices.
