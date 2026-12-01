@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T14:01:08.728824+05:30",
+ "updated": "2026-12-01T14:04:08.816775+05:30",
  "picks_asof": "2026-11-27",
  "start_cash": 200000.0,
  "goal": {
@@ -9,15 +9,15 @@
  "strategies": [
   {
    "strategy": "unified",
-   "equity": 226353.13,
-   "return_pct": 13.177,
+   "equity": 226339.29,
+   "return_pct": 13.17,
    "cash": 1163.93,
    "open_positions": 8,
    "closed_trades": 0,
    "win_rate_pct": null,
    "costs_paid": 235.82,
    "goal_pct": 10.0,
-   "goal_progress_pct": 131.8,
+   "goal_progress_pct": 131.7,
    "positions": [
     {
      "symbol": "TFCILTD.NS",
@@ -30,85 +30,85 @@
      "symbol": "LENSKART.NS",
      "qty": 71,
      "avg_price": 662.84,
-     "last": 723.8,
+     "last": 724.1,
      "exit_on": null
     },
     {
      "symbol": "NITINSPIN.NS",
      "qty": 64,
      "avg_price": 610.86,
-     "last": 733.4,
+     "last": 732.9,
      "exit_on": null
     },
     {
      "symbol": "IPCALAB.NS",
      "qty": 11,
      "avg_price": 1929.89,
-     "last": 1735.3,
+     "last": 1735.4,
      "exit_on": null
     },
     {
      "symbol": "VSSL.NS",
      "qty": 30,
      "avg_price": 412.02,
-     "last": 368.7,
+     "last": 368.8,
      "exit_on": null
     },
     {
      "symbol": "VIJAYA.NS",
      "qty": 2,
      "avg_price": 1499.65,
-     "last": 1544.6,
+     "last": 1543.5,
      "exit_on": null
     },
     {
      "symbol": "DCBBANK.NS",
      "qty": 16,
      "avg_price": 208.27,
-     "last": 219.99,
+     "last": 219.75,
      "exit_on": null
     },
     {
      "symbol": "KTKBANK.NS",
      "qty": 8,
      "avg_price": 325.29,
-     "last": 326.1,
+     "last": 325.95,
      "exit_on": null
     }
    ]
   },
   {
    "strategy": "benchmark",
-   "equity": 226155.02,
-   "return_pct": 13.078,
+   "equity": 226116.77,
+   "return_pct": 13.058,
    "cash": 59.27,
    "open_positions": 1,
    "closed_trades": 0,
    "win_rate_pct": null,
    "costs_paid": 237.13,
    "goal_pct": 10.0,
-   "goal_progress_pct": 130.8,
+   "goal_progress_pct": 130.6,
    "positions": [
     {
      "symbol": "NIFTYBEES.NS",
      "qty": 765,
      "avg_price": 261.05,
-     "last": 295.55,
+     "last": 295.5,
      "exit_on": null
     }
    ]
   },
   {
    "strategy": "intramonth",
-   "equity": 213331.31,
-   "return_pct": 6.666,
+   "equity": 213328.51,
+   "return_pct": 6.664,
    "cash": 1790.51,
    "open_positions": 5,
    "closed_trades": 0,
    "win_rate_pct": null,
    "costs_paid": 235.08,
    "goal_pct": 10.0,
-   "goal_progress_pct": 66.7,
+   "goal_progress_pct": 66.6,
    "positions": [
     {
      "symbol": "TFCILTD.NS",
@@ -121,43 +121,43 @@
      "symbol": "LENSKART.NS",
      "qty": 60,
      "avg_price": 662.84,
-     "last": 723.8,
+     "last": 724.1,
      "exit_on": null
     },
     {
      "symbol": "NITINSPIN.NS",
      "qty": 65,
      "avg_price": 610.86,
-     "last": 733.4,
+     "last": 732.9,
      "exit_on": null
     },
     {
      "symbol": "IPCALAB.NS",
      "qty": 20,
      "avg_price": 1929.89,
-     "last": 1735.3,
+     "last": 1735.4,
      "exit_on": null
     },
     {
      "symbol": "VSSL.NS",
      "qty": 97,
      "avg_price": 412.02,
-     "last": 368.7,
+     "last": 368.8,
      "exit_on": null
     }
    ]
   },
   {
    "strategy": "oracle",
-   "equity": 212239.74,
-   "return_pct": 6.12,
+   "equity": 212182.76,
+   "return_pct": 6.091,
    "cash": 3930.41,
    "open_positions": 12,
    "closed_trades": 0,
    "win_rate_pct": null,
    "costs_paid": 232.54,
    "goal_pct": 10.0,
-   "goal_progress_pct": 61.2,
+   "goal_progress_pct": 60.9,
    "positions": [
     {
      "symbol": "TFCILTD.NS",
@@ -170,63 +170,63 @@
      "symbol": "LENSKART.NS",
      "qty": 25,
      "avg_price": 662.84,
-     "last": 723.8,
+     "last": 724.1,
      "exit_on": null
     },
     {
      "symbol": "NITINSPIN.NS",
      "qty": 27,
      "avg_price": 610.86,
-     "last": 733.4,
+     "last": 732.9,
      "exit_on": null
     },
     {
      "symbol": "IPCALAB.NS",
      "qty": 8,
      "avg_price": 1929.89,
-     "last": 1735.3,
+     "last": 1735.4,
      "exit_on": null
     },
     {
      "symbol": "VSSL.NS",
      "qty": 40,
      "avg_price": 412.02,
-     "last": 368.7,
+     "last": 368.8,
      "exit_on": null
     },
     {
      "symbol": "VIJAYA.NS",
      "qty": 11,
      "avg_price": 1498.95,
-     "last": 1544.6,
+     "last": 1543.5,
      "exit_on": null
     },
     {
      "symbol": "DCBBANK.NS",
      "qty": 79,
      "avg_price": 208.51,
-     "last": 219.99,
+     "last": 219.75,
      "exit_on": null
     },
     {
      "symbol": "KTKBANK.NS",
      "qty": 50,
      "avg_price": 325.89,
-     "last": 326.1,
+     "last": 325.95,
      "exit_on": null
     },
     {
      "symbol": "SAILIFE.NS",
      "qty": 10,
      "avg_price": 1593.39,
-     "last": 1851.7,
+     "last": 1852.6,
      "exit_on": null
     },
     {
      "symbol": "GKSL.NS",
      "qty": 94,
      "avg_price": 173.81,
-     "last": 145.18,
+     "last": 145.25,
      "exit_on": null
     },
     {
@@ -240,127 +240,127 @@
      "symbol": "LAURUSLABS.NS",
      "qty": 8,
      "avg_price": 2010.91,
-     "last": 2534.2,
+     "last": 2530.1,
      "exit_on": null
     }
    ]
   },
   {
    "strategy": "random_hold",
-   "equity": 211283.48,
-   "return_pct": 5.642,
+   "equity": 211175.42,
+   "return_pct": 5.588,
    "cash": 563.7,
    "open_positions": 7,
    "closed_trades": 15,
    "win_rate_pct": 73.3,
    "costs_paid": 1218.56,
    "goal_pct": 10.0,
-   "goal_progress_pct": 56.4,
+   "goal_progress_pct": 55.9,
    "positions": [
     {
      "symbol": "KTKBANK.NS",
      "qty": 40,
      "avg_price": 331.85,
-     "last": 326.1,
+     "last": 325.95,
      "exit_on": "2026-12-10"
     },
     {
      "symbol": "SBC.NS",
      "qty": 565,
      "avg_price": 68.28,
-     "last": 70.34,
+     "last": 70.42,
      "exit_on": "2026-12-16"
     },
     {
      "symbol": "KRISHANA.NS",
      "qty": 158,
      "avg_price": 242.98,
-     "last": 245.54,
+     "last": 245.3,
      "exit_on": "2027-01-06"
     },
     {
      "symbol": "SHREEJISPG.NS",
      "qty": 42,
      "avg_price": 905.11,
-     "last": 924.3,
+     "last": 924.0,
      "exit_on": "2027-01-06"
     },
     {
      "symbol": "NITINSPIN.NS",
      "qty": 37,
      "avg_price": 720.28,
-     "last": 733.4,
+     "last": 732.9,
      "exit_on": "2027-01-20"
     },
     {
      "symbol": "MBAPL.NS",
      "qty": 138,
      "avg_price": 195.34,
-     "last": 196.22,
+     "last": 195.94,
      "exit_on": "2027-01-18"
     },
     {
      "symbol": "FEDERALBNK.NS",
      "qty": 72,
      "avg_price": 369.9,
-     "last": 362.55,
+     "last": 362.0,
      "exit_on": "2026-12-25"
     }
    ]
   },
   {
    "strategy": "intraweek",
-   "equity": 208531.28,
-   "return_pct": 4.266,
+   "equity": 208327.05,
+   "return_pct": 4.164,
    "cash": 1212.51,
    "open_positions": 5,
    "closed_trades": 45,
    "win_rate_pct": 51.1,
    "costs_paid": 4937.08,
    "goal_pct": 10.0,
-   "goal_progress_pct": 42.7,
+   "goal_progress_pct": 41.6,
    "positions": [
     {
      "symbol": "SHREEJISPG.NS",
      "qty": 44,
      "avg_price": 928.74,
-     "last": 924.3,
+     "last": 924.0,
      "exit_on": "2026-12-07"
     },
     {
      "symbol": "NITINSPIN.NS",
      "qty": 58,
      "avg_price": 716.07,
-     "last": 733.4,
+     "last": 732.9,
      "exit_on": "2026-12-07"
     },
     {
      "symbol": "MBAPL.NS",
      "qty": 211,
      "avg_price": 196.49,
-     "last": 196.22,
+     "last": 195.94,
      "exit_on": "2026-12-07"
     },
     {
      "symbol": "KRISHANA.NS",
      "qty": 170,
      "avg_price": 244.37,
-     "last": 245.54,
+     "last": 245.3,
      "exit_on": "2026-12-07"
     },
     {
      "symbol": "FEDERALBNK.NS",
      "qty": 113,
      "avg_price": 365.65,
-     "last": 362.55,
+     "last": 362.0,
      "exit_on": "2026-12-07"
     }
    ]
   },
   {
    "strategy": "snake_abs_exit",
-   "equity": 207664.75,
-   "return_pct": 3.832,
+   "equity": 207654.36,
+   "return_pct": 3.827,
    "cash": 554.95,
    "open_positions": 7,
    "closed_trades": 2,
@@ -373,14 +373,14 @@
      "symbol": "GANDHAR.NS",
      "qty": 119,
      "avg_price": 278.12,
-     "last": 245.85,
+     "last": 246.12,
      "exit_on": null
     },
     {
      "symbol": "BLUSPRING.NS",
      "qty": 232,
      "avg_price": 143.46,
-     "last": 143.9,
+     "last": 144.04,
      "exit_on": null
     },
     {
@@ -408,42 +408,42 @@
      "symbol": "DIFFNKG.NS",
      "qty": 12,
      "avg_price": 429.44,
-     "last": 440.95,
+     "last": 440.3,
      "exit_on": null
     },
     {
      "symbol": "KRISHNADEF.NS",
      "qty": 24,
      "avg_price": 1287.63,
-     "last": 1412.7,
+     "last": 1409.9,
      "exit_on": null
     }
    ]
   },
   {
    "strategy": "snake_abs_exit_conv",
-   "equity": 207074.74,
-   "return_pct": 3.537,
+   "equity": 207111.76,
+   "return_pct": 3.556,
    "cash": 24644.39,
    "open_positions": 6,
    "closed_trades": 3,
    "win_rate_pct": 66.7,
    "costs_paid": 385.35,
    "goal_pct": 10.0,
-   "goal_progress_pct": 35.4,
+   "goal_progress_pct": 35.6,
    "positions": [
     {
      "symbol": "GANDHAR.NS",
      "qty": 120,
      "avg_price": 278.12,
-     "last": 245.85,
+     "last": 246.12,
      "exit_on": null
     },
     {
      "symbol": "BLUSPRING.NS",
      "qty": 233,
      "avg_price": 143.46,
-     "last": 143.9,
+     "last": 144.04,
      "exit_on": null
     },
     {
@@ -471,77 +471,77 @@
      "symbol": "KRISHNADEF.NS",
      "qty": 10,
      "avg_price": 1287.63,
-     "last": 1412.7,
+     "last": 1409.9,
      "exit_on": null
     }
    ]
   },
   {
    "strategy": "benchmark_smallcap",
-   "equity": 204494.69,
-   "return_pct": 2.247,
+   "equity": 204483.48,
+   "return_pct": 2.242,
    "cash": 125.18,
    "open_positions": 1,
    "closed_trades": 0,
    "win_rate_pct": null,
    "costs_paid": 237.05,
    "goal_pct": 10.0,
-   "goal_progress_pct": 22.5,
+   "goal_progress_pct": 22.4,
    "positions": [
     {
      "symbol": "HDFCSML250.NS",
      "qty": 1121,
      "avg_price": 178.09,
-     "last": 182.31,
+     "last": 182.3,
      "exit_on": null
     }
    ]
   },
   {
    "strategy": "nifty_calls",
-   "equity": 201974.77,
-   "return_pct": 0.987,
+   "equity": 201320.97,
+   "return_pct": 0.66,
    "cash": 189484.8,
    "open_positions": 1,
    "closed_trades": 3,
    "win_rate_pct": 33.3,
    "costs_paid": 231.43,
    "goal_pct": 10.0,
-   "goal_progress_pct": 9.9,
+   "goal_progress_pct": 6.6,
    "positions": [
     {
      "symbol": "NIFTY 03Dec 25850 CE (SIMULATED)",
      "qty": 75,
      "avg_price": 164.29,
-     "last": 166.53,
+     "last": 157.82,
      "exit_on": "2026-12-03"
     }
    ]
   },
   {
    "strategy": "snake_abs",
-   "equity": 200423.26,
-   "return_pct": 0.212,
+   "equity": 200682.01,
+   "return_pct": 0.341,
    "cash": 4700.31,
    "open_positions": 6,
    "closed_trades": 1,
    "win_rate_pct": 100.0,
    "costs_paid": 254.86,
    "goal_pct": 10.0,
-   "goal_progress_pct": 2.1,
+   "goal_progress_pct": 3.4,
    "positions": [
     {
      "symbol": "GANDHAR.NS",
      "qty": 119,
      "avg_price": 279.02,
-     "last": 245.85,
+     "last": 246.12,
      "exit_on": null
     },
     {
      "symbol": "BLUSPRING.NS",
      "qty": 228,
      "avg_price": 145.75,
-     "last": 143.9,
+     "last": 144.04,
      "exit_on": null
     },
     {
@@ -555,7 +555,7 @@
      "symbol": "RUBYMILLS.NS",
      "qty": 66,
      "avg_price": 504.86,
-     "last": 456.25,
+     "last": 459.2,
      "exit_on": null
     },
     {
@@ -576,28 +576,28 @@
   },
   {
    "strategy": "snake_abs_conv",
-   "equity": 200228.85,
-   "return_pct": 0.114,
+   "equity": 200484.93,
+   "return_pct": 0.242,
    "cash": 4718.25,
    "open_positions": 6,
    "closed_trades": 1,
    "win_rate_pct": 100.0,
    "costs_paid": 254.65,
    "goal_pct": 10.0,
-   "goal_progress_pct": 1.1,
+   "goal_progress_pct": 2.4,
    "positions": [
     {
      "symbol": "GANDHAR.NS",
      "qty": 119,
      "avg_price": 280.02,
-     "last": 245.85,
+     "last": 246.12,
      "exit_on": null
     },
     {
      "symbol": "BLUSPRING.NS",
      "qty": 230,
      "avg_price": 145.21,
-     "last": 143.9,
+     "last": 144.04,
      "exit_on": null
     },
     {
@@ -611,7 +611,7 @@
      "symbol": "RUBYMILLS.NS",
      "qty": 65,
      "avg_price": 507.76,
-     "last": 456.25,
+     "last": 459.2,
      "exit_on": null
     },
     {
@@ -741,21 +741,21 @@
   },
   {
    "strategy": "snake_anaconda",
-   "equity": 192504.33,
-   "return_pct": -3.748,
+   "equity": 192567.41,
+   "return_pct": -3.716,
    "cash": 120.64,
    "open_positions": 7,
    "closed_trades": 3,
    "win_rate_pct": 33.3,
    "costs_paid": 374.34,
    "goal_pct": 10.0,
-   "goal_progress_pct": -37.5,
+   "goal_progress_pct": -37.2,
    "positions": [
     {
      "symbol": "GANDHAR.NS",
      "qty": 118,
      "avg_price": 282.92,
-     "last": 245.85,
+     "last": 246.12,
      "exit_on": null
     },
     {
@@ -769,7 +769,7 @@
      "symbol": "BLUSPRING.NS",
      "qty": 223,
      "avg_price": 148.42,
-     "last": 143.9,
+     "last": 144.04,
      "exit_on": null
     },
     {
@@ -830,21 +830,21 @@
   },
   {
    "strategy": "gold",
-   "equity": 168196.84,
-   "return_pct": -15.902,
+   "equity": 168163.96,
+   "return_pct": -15.918,
    "cash": 15.64,
    "open_positions": 1,
    "closed_trades": 0,
    "win_rate_pct": null,
    "costs_paid": 237.18,
    "goal_pct": 10.0,
-   "goal_progress_pct": -159.0,
+   "goal_progress_pct": -159.2,
    "positions": [
     {
      "symbol": "GOLDBEES.NS",
      "qty": 1644,
      "avg_price": 121.5,
-     "last": 102.3,
+     "last": 102.28,
      "exit_on": null
     }
    ]
@@ -852,7 +852,7 @@
  ],
  "combined": {
   "date": "2026-12-01",
-  "equity": 189482.89,
+  "equity": 189390.58,
   "w_unified": 0.201,
   "w_intraday": 0.0,
   "w_intraweek": 0.065,
