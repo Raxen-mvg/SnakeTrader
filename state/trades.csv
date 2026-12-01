@@ -140,6 +140,10 @@ random_hold,2026-11-20T09:31:47.371254+05:30,BUY,SHREEJISPG.NS,42,905.1056,38014
 random_hold,2026-11-23T09:31:51.992362+05:30,SELL,SONACOMS.NS,16,894.1068,14305.71,30.18,delivery,random holding period elapsed,1578.91
 random_hold,2026-11-26T09:31:43.658296+05:30,SELL,SOMANYCERA.NS,23,552.9194,12717.15,28.53,delivery,random holding period elapsed,-506.7
 random_hold,2026-11-30T09:31:24.097817+05:30,SELL,MBAPL.NS,201,195.9057,39377.05,56.19,delivery,random holding period elapsed,763.57
+random_hold,2026-12-01T09:31:49.650281+05:30,SELL,FEDERALBNK.NS,38,368.796,14014.25,29.88,delivery,random holding period elapsed,797.62
+random_hold,2026-12-01T09:31:49.650281+05:30,BUY,NITINSPIN.NS,37,720.2788,26650.32,31.64,delivery,model rank 1.000,
+random_hold,2026-12-01T09:31:49.650281+05:30,BUY,MBAPL.NS,138,195.3426,26957.28,32.01,delivery,model rank 0.999,
+random_hold,2026-12-01T09:31:49.650281+05:30,BUY,FEDERALBNK.NS,72,369.904,26633.09,31.62,delivery,model rank 0.999,
 gold,2026-09-28T11:31:07.188052+05:30,BUY,GOLDBEES.NS,1644,121.5007,199747.18,237.18,delivery,gold held,
 nifty_calls,2026-09-28T11:31:07.188052+05:30,BUY,NIFTY 01Oct 22850 CE (SIMULATED),75,95.6415,7173.11,26.83,option,"SIMULATED Black-Scholes, realised vol 10.3%",
 nifty_calls,2026-10-01T13:28:09.492051+05:30,SELL,NIFTY 01Oct 22850 CE (SIMULATED),75,0.0,0.0,23.6,option,SIMULATED option exit,-7196.71
@@ -220,6 +224,7 @@ snake_abs_exit_conv,2026-10-09T09:31:05.743341+05:30,SELL,BHAGYANGR.NS,83,43.384
 snake_abs_exit_conv,2026-11-09T09:31:59.026662+05:30,SELL,RUBYMILLS.NS,66,474.6869,31329.34,47.84,delivery,SNAKE exit model: switching expected to beat holding by 2.35% over 10 sessions (held 25 sessions),-1573.01
 snake_abs_exit_conv,2026-11-09T09:31:59.026662+05:30,BUY,SOLARWORLD.NS,206,110.836,22832.22,27.11,delivery,SNAKE expects +7.37% over 63 sessions against a 0.61% round trip; stake 1.26x the equal share,
 snake_abs_exit_conv,2026-11-11T09:31:09.497654+05:30,BUY,KRISHNADEF.NS,10,1287.6286,12876.29,15.29,delivery,SNAKE expects +7.37% over 63 sessions against a 0.64% round trip; stake 1.00x the equal share,
+snake_abs_exit_conv,2026-12-01T09:31:49.650281+05:30,SELL,SOLARWORLD.NS,206,117.4935,24203.66,40.45,delivery,"SNAKE exit: expects -0.12%, selling costs 0.32%",1330.99
 snake_anaconda,2026-10-05T10:05:58.122711+05:30,BUY,GANDHAR.NS,118,282.9238,33385.0,39.64,delivery,SNAKE expects +7.38% over 63 sessions against a 0.57% round trip; stake 1.01x the equal share,
 snake_anaconda,2026-10-05T10:05:58.122711+05:30,BUY,BHAGYANGR.NS,82,405.0567,33214.65,39.44,delivery,SNAKE expects +7.37% over 63 sessions against a 0.57% round trip; stake 1.00x the equal share,
 snake_anaconda,2026-10-05T10:05:58.122711+05:30,BUY,CNL.NS,31,1061.2896,32899.98,39.07,delivery,SNAKE expects +7.36% over 63 sessions against a 0.57% round trip; stake 1.00x the equal share,
